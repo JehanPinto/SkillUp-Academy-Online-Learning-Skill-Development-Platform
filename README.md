@@ -1,10 +1,10 @@
-# TiVo Tea - Natural Homemade Herbal Tea Brand Website
+# Teavo Tea - Natural Homemade Herbal Tea Brand Website
 
-A promotional website for TiVo Tea, a homemade herbal tea brand offering natural Ginger, Lemon, and Cinnamon tea blends.
+A promotional website for Teavo Tea, a homemade herbal tea brand offering natural Ginger, Lemon, and Cinnamon tea blends.
 
-## About TiVo Tea
+## About Teavo Tea
 
-TiVo Tea is a homemade tea brand focused on bringing natural wellness to every cup. Our website serves as the main digital platform for:
+Teavo Tea is a homemade tea brand focused on bringing natural wellness to every cup. Our website serves as the main digital platform for:
 
 - **Brand Promotion**: Showcasing our natural, homemade tea products
 - **Product Display**: Presenting our three signature flavors - Ginger, Lemon, and Cinnamon
@@ -28,17 +28,16 @@ TiVo Tea is a homemade tea brand focused on bringing natural wellness to every c
 
 ## Customization
 
-TiVo Tea offers unique customization options:
+Teavo Tea offers unique customization options:
 - Choose your favorite flavor
 - Select your quantity
 - Create mixed flavor packs
 
 ## Social Media Integration
 
-- Facebook - Promotions and customer engagement
-- Instagram - Product visuals and brand story
+- TikTok - @teavo98
 - WhatsApp - Direct orders and customer service
-- LinkedIn - Brand professionalism and partnerships
+- YouTube - @teavo0926
 
 ## Technologies Used
 
@@ -50,8 +49,8 @@ TiVo Tea offers unique customization options:
 
 ## Contact
 
-- **WhatsApp**: +94 71 123 4567
-- **Email**: info@tivotea.lk
+- **WhatsApp**: +94 72 597 0754
+- **Email**: info@teavotea.lk
 
 ---
 
